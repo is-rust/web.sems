@@ -1,0 +1,18 @@
+{
+  "users": [
+    { "id": "1", "name": "Анна Морозова", "email": "anna@example.com" },
+    { "id": "2", "name": "Илья Волков", "email": "ilya@example.com" },
+    { "id": "3", "name": "Мария Соколова", "email": "maria@example.com" },
+    { "id": "4", "name": "Павел Лебедев", "email": "pavel@example.com" }
+  ],
+  "tasks": [
+    { "id": "1", "userId": "1", "title": "Подготовить прототип экрана задач", "status": "todo" },
+    { "id": "2", "userId": "1", "title": "Согласовать структуру профиля", "status": "doing" },
+    { "id": "3", "userId": "1", "title": "Собрать обратную связь от команды", "status": "done" },
+    { "id": "4", "userId": "2", "title": "Описать маршруты приложения", "status": "done" },
+    { "id": "5", "userId": "2", "title": "Обновить начальные данные", "status": "todo" },
+    { "id": "6", "userId": "3", "title": "Проверить состояния загрузки и ошибок", "status": "doing" },
+    { "id": "7", "userId": "3", "title": "Подготовить сценарии демонстрации", "status": "todo" },
+    { "id": "8", "userId": "4", "title": "Проверить работу фильтров", "status": "done" }
+  ]
+}
